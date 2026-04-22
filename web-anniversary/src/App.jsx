@@ -104,14 +104,13 @@ function App() {
 
             {/* --- FOTO UTAMA --- */}
             <div className="polaroid p1">
-              <img src="/foto1.png" alt="us" />
+              <img src="/foto1.jpeg" alt="us" />
             </div>
             <div className="polaroid p2">
-              <img src="/foto2.jpg" alt="us" />
+              <img src="/foto2.jpeg" alt="us" />
             </div>
             <div className="polaroid p3">
-              <img src="/foto3.jpg" alt="us" />
-              <div style={{textAlign:'center', marginTop:'5px', fontFamily:'Kalam'}}>cutie</div>
+              <img src="/foto3.jpeg" alt="us" />
             </div>
             {/* Jaring laba-laba */}
             <img className="deco p5" src="/jaring.png" alt="spiderweb" />
@@ -135,6 +134,11 @@ function App() {
             every little things you do, from the way you smile to the way you talk, just makes my heart so full. i love how we can laugh about smallest things and how even in the quiet moments, there's a kind of magic between us. you make me feel like i'm exactly where i'm supposed to be, and i can't imagine my life without you in it.
             <br/><br/>
             i love you more than words can express, and i can't wait to spend forever with you.
+          </div>
+
+          <div className="scrapbook-section">
+            <h2 className="happy-month-title">Happy 5 Month</h2>
+            <img src="/scrapbook.png" alt="Scrapbook Memories" className="scrapbook-image" />
           </div>
 
           {/* Timer Section */}
@@ -175,7 +179,7 @@ function App() {
 
             <div className="photo-grid-bottom">
               <img src="/image.png" alt="memories" />
-              <img src="/imagee.png" alt="memories" />
+              <img src="/imagee.jpeg" alt="memories" />
             </div>
 
             <div style={{ overflow: 'hidden', paddingBottom: '20px' }}>

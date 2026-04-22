@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=Londrina+Outline&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Cherry+Bomb+One&family=Chewy&display=swap');
 
 * {
   box-sizing: border-box;
@@ -132,7 +133,7 @@ body {
 .polaroid {
   position: absolute;
   background: white;
-  padding: 10px 10px 30px 10px;
+  padding: 10px 10px 20px 10px;
   box-shadow: 2px 4px 15px rgba(0,0,0,0.1);
   border: 1px solid #eaeaea;
 }
@@ -240,7 +241,7 @@ body {
   display: flex;
   justify-content: center;
   gap: 10px;
-  font-family: 'Londrina Outline', cursive;
+  font-family: 'Cherry Bomb One', cursive;
   font-size: 42px;
   color: #2b5c8f;
   font-weight: bold;
@@ -255,8 +256,8 @@ body {
 .timer-label {
   font-family: 'Inter', sans-serif;
   font-size: 12px;
-  color: #888;
-  margin-top: -5px;
+  color: #7a1010;
+  margin-top: 5px;
 }
 
 /* Maroon Section */
@@ -311,4 +312,27 @@ body {
   border-radius: 20px;
   float: right;
   font-size: 14px;
+}
+
+/* Styling untuk Section Scrapbook Baru */
+.scrapbook-section {
+  text-align: center;
+  margin: 40px 0; /* Memberi jarak atas dan bawah */
+}
+
+.happy-month-title {
+  font-family: 'Cherry Bomb One', cursive; /* Font yang lebih bulat dan ceria */
+  font-size: 40px; /* Sedikit diperbesar */
+  color: #2b5c8f;  
+  line-height: 0.9; /* Membuat jarak antara 'HAPPY' dan '5 MONTH' jadi rapat */
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.scrapbook-image {
+  width: 100%; /* Membuat gambar menyesuaikan lebar layar HP */
+  border-radius: 12px; /* Memberi efek lengkung di sudut foto */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Sedikit bayangan supaya elegan */
+  display: block;
 }
